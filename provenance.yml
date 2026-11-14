@@ -5,12 +5,27 @@ artifacts:
   agentic-access/amazon-outposts-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-outposts-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-outposts-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-outposts-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  changelog/amazon-outposts-changelog.yml:
+    method: searched
+    evidence: declared in the artifact
+  cli/amazon-outposts-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-outposts-catalog-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-outposts-catalog-api
@@ -59,6 +74,27 @@ artifacts:
   collections/amazon-outposts.postman_collection.json:
     method: derived
     evidence: openapi/amazon-outposts
+  compliance/amazon-outposts-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-outposts-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-outposts-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-outposts-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-outposts-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-outposts-error-codes.yml:
+    method: searched
+    evidence: declared in the artifact
+  errors/amazon-outposts-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/openapi-access-denied-exception-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -611,13 +647,187 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-outposts-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/amazon-outposts-integration-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  json-ld/amazon-outposts-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
   json-ld/amazon-outposts-openapi-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-cancel-capacity-task-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-create-endpoint-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-create-order-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-create-order-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-create-outpost-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-create-quote-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-create-renewal-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-create-renewal-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-create-site-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-delete-outpost-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-delete-quote-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-delete-site-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-capacity-task-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-capacity-task-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-catalog-item-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-catalog-item-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-connection-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-connection-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-order-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-order-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-outpost-billing-information-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-outpost-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-quote-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-get-site-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-asset-instances-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-assets-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-capacity-tasks-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-catalog-items-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-catalog-items-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-endpoints-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-orders-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-orders-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-outposts-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-outposts-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-outposts-with-s3-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-outposts-with-s3-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-quotes-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-quotes-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-shared-endpoints-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-shared-endpoints-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-sites-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-sites-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-tags-for-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-list-tags-for-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-start-capacity-task-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-start-capacity-task-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-start-connection-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-start-connection-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-tag-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-untag-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-update-outpost-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-update-quote-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-update-site-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-outposts-update-site-rack-physical-properties-input-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/openapi-access-denied-exception-schema.json:
@@ -1715,7 +1925,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -1784,40 +1994,57 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-outposts-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  llms/amazon-outposts-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-outposts-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-outposts-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-outposts-capacity-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-outposts-catalog-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-outposts-connections-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-outposts-list-orders-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-outposts-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-outposts-orders-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-outposts-outposts-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-outposts-quotes-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/amazon-outposts-s3outposts-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-outposts-sites-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-outposts-tags-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  packages/amazon-outposts-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-outposts-patterns.yml:
     method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    evidence: declared in the artifact
   plans/amazon-outposts-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -1843,9 +2070,12 @@ artifacts:
     method: derived
     evidence: openapi/amazon-outposts-tags-api
   rate-limits/amazon-outposts-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-outposts-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-outposts-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-outposts-spectral-rules.yml:
@@ -1860,9 +2090,41 @@ artifacts:
   security/amazon-outposts-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
+  skills/_index.yml:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-outposts-manage-capacity.md:
+    method: unknown
+    evidence: no authorship recorded
+  skills/amazon-outposts-order-outpost.md:
+    method: unknown
+    evidence: no authorship recorded
   smithy/outposts-2019-12-03.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/outposts/service/2019-12-03/outposts-2019-12-03.json
+      (sha256 0c52837db231, fetched 2026-11-11T21:13:30+00:00)
+  smithy/s3outposts-2017-07-25.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/s3outposts/service/2017-07-25/s3outposts-2017-07-25.json
+      (sha256 9c33e601b820, fetched 2026-11-11T21:13:31+00:00)
+  terms/amazon-outposts-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-outposts-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-outposts-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-outposts-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-outposts-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-outposts-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-outposts-well-known.yml:
     method: unknown
     evidence: no authorship recorded

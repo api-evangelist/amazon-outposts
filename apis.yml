@@ -1,10 +1,13 @@
 aid: amazon-outposts
+
 name: Amazon Outposts
-description: AWS Outposts is a family of fully managed solutions delivering AWS infrastructure and services
-  to virtually any on-premises or edge location for a truly consistent hybrid experience. It allows you
-  to extend AWS infrastructure, AWS services, APIs, and tools to virtually any data center, co-location
-  space, or on-premises facility.
+
+description: AWS Outposts is a family of fully managed solutions delivering AWS infrastructure and services to virtually any on-premises or edge
+  location for a truly consistent hybrid experience. It allows you to extend AWS infrastructure, AWS services, APIs, and tools to virtually any
+  data center, co-location space, or on-premises facility.
+
 type: Index
+
 deliveryModel:
   model: saas
   open_source: false
@@ -17,6 +20,7 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 accessModel:
   pricing: enterprise
   onboarding: unknown
@@ -24,13 +28,15 @@ accessModel:
   try_now: false
   public: false
   label: Enterprise
-  confidence: low
+  confidence: medium
   source:
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-outposts.png
+
 tags:
 - Amazon Web Services
 - Edge Computing
@@ -43,171 +49,70 @@ tags_raw:
 - Hybrid Cloud
 - Infrastructure
 - On-Premises
+
 url: https://raw.githubusercontent.com/api-evangelist/amazon-outposts/refs/heads/main/apis.yml
+
 created: '2026-03-16'
+
 modified: '2026-09-16'
+
 specificationVersion: '0.23'
-apis:
-- aid: amazon-outposts:amazon-outposts-catalog-api
-  name: Amazon Outposts Catalog API
-  description: The Catalog API from Amazon Outposts — 2 operation(s) for catalog.
-  humanURL: https://aws.amazon.com/outposts/
-  baseURL: https://outposts.amazonaws.com
-  tags:
-  - Catalog
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-outposts-catalog-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/outposts/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/outposts/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/outposts/faqs/
-- aid: amazon-outposts:amazon-outposts-connections-api
-  name: Amazon Outposts Connections API
-  description: The Connections API from Amazon Outposts — 2 operation(s) for connections.
-  humanURL: https://aws.amazon.com/outposts/
-  baseURL: https://outposts.amazonaws.com
-  tags:
-  - Connections
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-outposts-connections-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/outposts/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/outposts/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/outposts/faqs/
-- aid: amazon-outposts:amazon-outposts-list-orders-api
-  name: Amazon Outposts List Orders API
-  description: The List Orders API from Amazon Outposts — 1 operation(s) for list orders.
-  humanURL: https://aws.amazon.com/outposts/
-  baseURL: https://outposts.amazonaws.com
-  tags:
-  - List Orders
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-outposts-list-orders-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/outposts/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/outposts/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/outposts/faqs/
-- aid: amazon-outposts:amazon-outposts-orders-api
-  name: Amazon Outposts Orders API
-  description: The Orders API from Amazon Outposts — 3 operation(s) for orders.
-  humanURL: https://aws.amazon.com/outposts/
-  baseURL: https://outposts.amazonaws.com
-  tags:
-  - Order
-  tags_raw:
-  - Orders
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-outposts-orders-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/outposts/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/outposts/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/outposts/faqs/
-- aid: amazon-outposts:amazon-outposts-outposts-api
-  name: Amazon Outposts API
-  description: The Outposts API from Amazon Outposts — 4 operation(s) for outposts.
-  humanURL: https://aws.amazon.com/outposts/
-  baseURL: https://outposts.amazonaws.com
-  tags:
-  - Outposts
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-outposts-outposts-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/outposts/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/outposts/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/outposts/faqs/
-- aid: amazon-outposts:amazon-outposts-sites-api
-  name: Amazon Outposts Sites API
-  description: The Sites API from Amazon Outposts — 5 operation(s) for sites.
-  humanURL: https://aws.amazon.com/outposts/
-  baseURL: https://outposts.amazonaws.com
-  tags:
-  - Sites
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-outposts-sites-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/outposts/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/outposts/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/outposts/faqs/
-- aid: amazon-outposts:amazon-outposts-tags-api
-  name: Amazon Outposts Tags API
-  description: The Tags API from Amazon Outposts — 2 operation(s) for tags.
-  humanURL: https://aws.amazon.com/outposts/
-  baseURL: https://outposts.amazonaws.com
-  tags:
-  - Tags
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-outposts-tags-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/outposts/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/outposts/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/outposts/faqs/
-- aid: amazon-outposts:amazon-outposts-capacity-api
-  name: Amazon Outposts Outposts Capacity API
-  description: The Outposts Capacity API from Amazon Outposts — 3 operation(s) for outposts capacity.
-  humanURL: https://aws.amazon.com/outposts/
-  baseURL: https://outposts.amazonaws.com
-  tags:
-  - Outposts Capacity
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-outposts-capacity-api-openapi.yml
-- aid: amazon-outposts:amazon-outposts-operations-api
-  name: Amazon Outposts Outposts Operations API
-  description: >-
-    The Outposts Operations API from Amazon Outposts — 14 operation(s) for outposts operations.
-  humanURL: https://aws.amazon.com/outposts/
-  baseURL: https://outposts.amazonaws.com
-  tags:
-  - Outposts Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-outposts-operations-api-openapi.yml
-- aid: amazon-outposts:amazon-outposts-quotes-api
-  name: Amazon Outposts Outposts Quotes API
-  description: The Outposts Quotes API from Amazon Outposts — 2 operation(s) for outposts quotes.
-  humanURL: https://aws.amazon.com/outposts/
-  baseURL: https://outposts.amazonaws.com
-  tags:
-  - Outposts Quotes
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-outposts-quotes-api-openapi.yml
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
 common:
+- type: Spectral
+  url: rules/amazon-outposts-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-outposts-rules.yml
+- type: Spectral
+  url: rules/amazon-outposts-jsonschema-spectral-rules.yml
+- type: JSONLD
+  url: json-ld/amazon-outposts-context.jsonld
+- type: Vocabulary
+  url: vocabulary/amazon-outposts-vocabulary.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: DataModel
+  url: data-model/amazon-outposts-data-model.yml
+- type: CLI
+  url: cli/amazon-outposts-cli.yml
+- type: ChangeLog
+  url: changelog/amazon-outposts-changelog.yml
+- type: Idempotency
+  url: conventions/amazon-outposts-conventions.yml
+- type: Conventions
+  url: conventions/amazon-outposts-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: ErrorCatalog
+  url: errors/amazon-outposts-error-codes.yml
+- type: ErrorCatalog
+  url: errors/amazon-outposts-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-outposts-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-outposts-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-outposts-security.txt
+- type: WellKnown
+  url: well-known/amazon-outposts-well-known.yml
+- type: Hosts
+  url: hosts/amazon-outposts-hosts.yml
+- type: Vendors
+  url: vendors/amazon-outposts-vendors.yml
+- type: SDKs
+  url: packages/amazon-outposts-packages.yml
+- type: Packages
+  url: packages/amazon-outposts-packages.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
 - type: Plans
   url: plans/amazon-outposts-plans-pricing.yml
 - type: RateLimits
@@ -276,8 +181,302 @@ common:
 - type: JSONSchema
   url: json-schema/openapi-address-line3-schema.json
   title: Openapi Address Line3
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
+- type: UsageTerms
+  url: terms/amazon-outposts-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-outposts-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-outposts-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-outposts-ai-preferences.yml
+
+apis:
+- aid: amazon-outposts:amazon-outposts-catalog-api
+  name: Amazon Outposts Catalog API
+  description: The Catalog API from Amazon Outposts — 2 operation(s) for catalog.
+  humanURL: https://aws.amazon.com/outposts/
+  baseURL: https://outposts.{region}.amazonaws.com
+  tags:
+  - Catalog
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-outposts-catalog-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/outposts/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/outposts/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/outposts/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-catalog-items-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-catalog-items-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-catalog-item-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-catalog-item-output-schema.json
+- aid: amazon-outposts:amazon-outposts-connections-api
+  name: Amazon Outposts Connections API
+  description: The Connections API from Amazon Outposts — 2 operation(s) for connections.
+  humanURL: https://aws.amazon.com/outposts/
+  baseURL: https://outposts.{region}.amazonaws.com
+  tags:
+  - Connections
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-outposts-connections-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/outposts/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/outposts/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/outposts/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-start-connection-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-start-connection-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-connection-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-connection-request-schema.json
+- aid: amazon-outposts:amazon-outposts-list-orders-api
+  name: Amazon Outposts List Orders API
+  description: The List Orders API from Amazon Outposts — 1 operation(s) for list orders.
+  humanURL: https://aws.amazon.com/outposts/
+  baseURL: https://outposts.{region}.amazonaws.com
+  tags:
+  - List Orders
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-outposts-list-orders-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/outposts/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/outposts/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/outposts/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-orders-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-orders-output-schema.json
+- aid: amazon-outposts:amazon-outposts-orders-api
+  name: Amazon Outposts Orders API
+  description: The Orders API from Amazon Outposts — 3 operation(s) for orders.
+  humanURL: https://aws.amazon.com/outposts/
+  baseURL: https://outposts.{region}.amazonaws.com
+  tags:
+  - Order
+  tags_raw:
+  - Orders
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-outposts-orders-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/outposts/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/outposts/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/outposts/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-create-order-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-order-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-create-order-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-order-output-schema.json
+- aid: amazon-outposts:amazon-outposts-outposts-api
+  name: Amazon Outposts API
+  description: The Outposts API from Amazon Outposts — 4 operation(s) for outposts.
+  humanURL: https://aws.amazon.com/outposts/
+  baseURL: https://outposts.{region}.amazonaws.com
+  tags:
+  - Outposts
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-outposts-outposts-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/outposts/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/outposts/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/outposts/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-create-outpost-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-outposts-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-update-outpost-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-outposts-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-delete-outpost-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-outpost-input-schema.json
+- aid: amazon-outposts:amazon-outposts-sites-api
+  name: Amazon Outposts Sites API
+  description: The Sites API from Amazon Outposts — 5 operation(s) for sites.
+  humanURL: https://aws.amazon.com/outposts/
+  baseURL: https://outposts.{region}.amazonaws.com
+  tags:
+  - Sites
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-outposts-sites-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/outposts/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/outposts/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/outposts/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-create-site-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-sites-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-update-site-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-delete-site-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-site-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-sites-output-schema.json
+- aid: amazon-outposts:amazon-outposts-tags-api
+  name: Amazon Outposts Tags API
+  description: The Tags API from Amazon Outposts — 2 operation(s) for tags.
+  humanURL: https://aws.amazon.com/outposts/
+  baseURL: https://outposts.{region}.amazonaws.com
+  tags:
+  - Tags
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-outposts-tags-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/outposts/latest/APIReference/Welcome.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/outposts/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/outposts/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/outposts/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-tag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-tags-for-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-tags-for-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-tag-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-untag-resource-response-schema.json
+- aid: amazon-outposts:amazon-outposts-capacity-api
+  name: Amazon Outposts Outposts Capacity API
+  description: The Outposts Capacity API from Amazon Outposts — 3 operation(s) for outposts capacity.
+  humanURL: https://aws.amazon.com/outposts/
+  baseURL: https://outposts.{region}.amazonaws.com
+  tags:
+  - Outposts Capacity
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-outposts-capacity-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-capacity-task-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-start-capacity-task-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-start-capacity-task-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-capacity-tasks-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-cancel-capacity-task-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-capacity-task-input-schema.json
+- aid: amazon-outposts:amazon-outposts-operations-api
+  name: Amazon Outposts Outposts Operations API
+  description: The Outposts Operations API from Amazon Outposts — 14 operation(s) for outposts operations.
+  humanURL: https://aws.amazon.com/outposts/
+  baseURL: https://outposts.{region}.amazonaws.com
+  tags:
+  - Outposts Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-outposts-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-update-site-rack-physical-properties-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-assets-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-outpost-billing-information-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-asset-instances-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-create-renewal-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-create-renewal-input-schema.json
+- aid: amazon-outposts:amazon-outposts-quotes-api
+  name: Amazon Outposts Outposts Quotes API
+  description: The Outposts Quotes API from Amazon Outposts — 2 operation(s) for outposts quotes.
+  humanURL: https://aws.amazon.com/outposts/
+  baseURL: https://outposts.{region}.amazonaws.com
+  tags:
+  - Outposts Quotes
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-outposts-quotes-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-create-quote-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-update-quote-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-quotes-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-quotes-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-delete-quote-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-get-quote-input-schema.json
+- aid: amazon-outposts:amazon-outposts-s3outposts-api
+  name: Amazon Outposts Outposts S3Outposts API
+  description: The Outposts S3Outposts API from Amazon Outposts — 5 operation(s) for outposts s3outposts.
+  humanURL: https://aws.amazon.com/outposts/
+  baseURL: https://s3-outposts.{region}.amazonaws.com
+  tags:
+  - Outposts S3Outposts
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-outposts-s3outposts-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-create-endpoint-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-outposts-with-s3-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-shared-endpoints-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-shared-endpoints-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-outposts-with-s3-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-outposts-list-endpoints-result-schema.json
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 7
+  pass: local-v6
